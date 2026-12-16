@@ -1,6 +1,6 @@
 <h1 align="center">Faisal Khan</h1>
 
-<h3 align="center">MERN Stack & WordPress Developer</h3>
+<h3 align="center">Software Engineer & Tech Entrepreneur | Full-Stack Development, AI & Automation | Co-Founder @ SparkDevX</h3>
 
 <p align="center">
   Building reliable web products from frontend to production.
