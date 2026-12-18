@@ -1,107 +1,127 @@
-<h1 align="center">Faisal Khan</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.png">
+  <img alt="FaisalDev — Think like a business owner. Build like an engineer." src="assets/header-light.png" width="100%">
+</picture>
 
-<h3 align="center">Software Engineer & Tech Entrepreneur | Full-Stack Development, AI & Automation | Co-Founder @ SparkDevX</h3>
+# Faisal Khan
 
-<p align="center">
-  Building reliable web products from frontend to production.
-</p>
+**Software Engineer & Tech Entrepreneur** · **Co-Founder @ [SparkDevX](https://sparkdevx.com/)**
 
-<p align="center">
-  <a href="https://faisaldev.net">
-    <img src="https://img.shields.io/badge/Portfolio-E55F18?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/faisaldev5">
-    <img src="https://img.shields.io/badge/LinkedIn-E55F18?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://sparkdevx.com">
-    <img src="https://img.shields.io/badge/SparkDevX-E55F18?style=for-the-badge&logo=googlechrome&logoColor=white" alt="SparkDevX" />
-  </a>
-  <a href="mailto:faisal@sparkdevx.com">
-    <img src="https://img.shields.io/badge/Email-E55F18?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+I have 4–5 years of hands-on software development experience, working across frontend, backend, databases and production delivery. I build software products, connect business systems and automate workflows that would otherwise take time or create friction for the people using them.
 
-## 👨‍💻 About Me
+My work combines engineering judgment with an understanding of the business behind the software, from defining the right problem and choosing an architecture to shipping, debugging and maintaining the solution.
 
-I'm **Faisal Khan**, a **MERN Stack & WordPress Developer** focused on building modern, responsive, scalable, and production-ready web solutions.
+## Engineering & capabilities
 
-I work across the complete development lifecycle: planning, frontend development, backend systems, databases, APIs, third-party integrations, deployment, hosting, performance optimization, and ongoing maintenance.
+- **Full-stack software engineering:** responsive interfaces, application architecture, backend logic and database-driven features.
+- **APIs & systems integration:** REST APIs, webhooks, authentication, OAuth, third-party integrations and connecting existing software.
+- **Automation & business solutions:** campaign workflows, background jobs, content management and custom tools that support day-to-day operations.
+- **Production engineering:** deployment, debugging, technical SEO, performance, testing and maintainability.
 
-My core stack includes **React, Node.js, Express.js, MongoDB, JavaScript, TypeScript, WordPress, PHP, and SQL**. I also work with modern deployment and infrastructure workflows across **VPS environments, AWS, Vercel, Cloudflare, and Linux-based servers**.
+### AI-assisted development
 
-I'm also the **Co-Founder of [SparkDevX](https://sparkdevx.com)**, where we design and develop digital solutions for businesses and clients.
+I use AI-assisted workflows with tools such as Codex, Claude and ChatGPT to explore implementation options, accelerate routine coding, investigate problems and review changes. I evaluate the output against the existing architecture, validate behavior through testing and take responsibility for the engineering decisions that go into production. I also explore where AI and automation can improve business workflows.
 
-I care about choosing the right technology for the problem, keeping implementation clean, and shipping products that work reliably in the real world.
+## Technical stack
 
-📫 **faisal@sparkdevx.com**  
-🌐 **[faisaldev.net](https://faisaldev.net)**
+<table>
+  <tr>
+    <td><strong>Frontend</strong></td>
+    <td>
+      <img src="assets/logos/typescript.svg" width="32" alt="TypeScript">
+      <img src="assets/logos/javascript.svg" width="32" alt="JavaScript">
+      <img src="assets/logos/react.svg" width="32" alt="React">
+      <img src="assets/logos/nextdotjs.svg" width="32" alt="Next.js">
+      <img src="assets/logos/tailwindcss.svg" width="32" alt="Tailwind CSS">
+      <img src="assets/logos/html5.svg" width="32" alt="HTML">
+      <img src="assets/logos/css.svg" width="32" alt="CSS">
+      <img src="assets/logos/bootstrap.svg" width="32" alt="Bootstrap">
+      <br>TypeScript · JavaScript · React · Next.js · Tailwind CSS · HTML · CSS · Bootstrap
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Backend &amp; CMS</strong></td>
+    <td>
+      <img src="assets/logos/nodedotjs.svg" width="32" alt="Node.js">
+      <img src="assets/logos/express.svg" width="32" alt="Express">
+      <img src="assets/logos/php.svg" width="32" alt="PHP">
+      <img src="assets/logos/wordpress.svg" width="32" alt="WordPress">
+      <br>Node.js · Express · PHP · WordPress
+      <br>REST APIs · Webhooks · Authentication (JWT/OAuth) · Third-party integrations
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Data &amp; workflows</strong></td>
+    <td>
+      <img src="assets/logos/postgresql.svg" width="32" alt="PostgreSQL">
+      <img src="assets/logos/supabase.svg" width="32" alt="Supabase">
+      <img src="assets/logos/redis.svg" width="32" alt="Redis">
+      <img src="assets/logos/mongodb.svg" width="32" alt="MongoDB">
+      <img src="assets/logos/mysql.svg" width="32" alt="MySQL">
+      <br>PostgreSQL · Supabase · Redis · MongoDB · MySQL · Prisma · BullMQ
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Cloud &amp; infrastructure</strong></td>
+    <td>
+      <img src="assets/logos/amazonwebservices.svg" width="32" alt="AWS">
+      <img src="assets/logos/cloudflare.svg" width="32" alt="Cloudflare">
+      <img src="assets/logos/linux.svg" width="32" alt="Linux">
+      <img src="assets/logos/vercel.svg" width="32" alt="Vercel">
+      <br>AWS · Cloudflare · Linux · VPS environments · Vercel
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Development tooling</strong></td>
+    <td>
+      <img src="assets/logos/git.svg" width="32" alt="Git">
+      <img src="assets/logos/docker.svg" width="32" alt="Docker">
+      <br>Git · GitHub · Docker workflows
+    </td>
+  </tr>
+</table>
 
----
+## Selected work
 
-## ⚡ What I Build
+### [Vekzi](https://vekzi.com/) — Email outreach SaaS
 
-- Full-stack web applications with the **MERN stack**
-- Modern, responsive **React / Next.js frontends**
-- Custom **WordPress websites and solutions**
-- **Node.js & Express.js** backends and REST APIs
-- Database-driven applications with **MongoDB, MySQL & SQL**
-- Third-party APIs, integrations, authentication, and backend workflows
-- Production deployments across **VPS, AWS, Vercel & Cloudflare**
-- Performance optimization, hosting setup, maintenance, and technical improvements
+**Role:** Full-stack software engineering collaborator
 
----
+A product that helps freelancers and businesses manage prospects, run email campaigns and automate follow-ups. I contribute across authentication, REST APIs, email-provider integrations, campaign workflows and background processing, as well as testing and production delivery.
 
-## 🧰 Tech Stack
+**Stack:** Next.js, TypeScript, Express, PostgreSQL, Prisma, Redis, BullMQ
 
-### Core
+### [SoulWithQuran](https://soulwithquran.com/) — Online education website
 
-![JavaScript](https://img.shields.io/badge/JavaScript-090A0C?style=for-the-badge&logo=javascript&logoColor=E55F18)
-![TypeScript](https://img.shields.io/badge/TypeScript-090A0C?style=for-the-badge&logo=typescript&logoColor=E55F18)
-![React](https://img.shields.io/badge/React-090A0C?style=for-the-badge&logo=react&logoColor=E55F18)
-![Next.js](https://img.shields.io/badge/Next.js-090A0C?style=for-the-badge&logo=nextdotjs&logoColor=E55F18)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-090A0C?style=for-the-badge&logo=tailwindcss&logoColor=E55F18)
-![Node.js](https://img.shields.io/badge/Node.js-090A0C?style=for-the-badge&logo=nodedotjs&logoColor=E55F18)
-![Express.js](https://img.shields.io/badge/Express.js-090A0C?style=for-the-badge&logo=express&logoColor=E55F18)
-![MongoDB](https://img.shields.io/badge/MongoDB-090A0C?style=for-the-badge&logo=mongodb&logoColor=E55F18)
-![WordPress](https://img.shields.io/badge/WordPress-090A0C?style=for-the-badge&logo=wordpress&logoColor=E55F18)
-![PHP](https://img.shields.io/badge/PHP-090A0C?style=for-the-badge&logo=php&logoColor=E55F18)
-![MySQL](https://img.shields.io/badge/MySQL-090A0C?style=for-the-badge&logo=mysql&logoColor=E55F18)
+**Role:** Website engineering and production delivery
 
-### Deployment & Infrastructure
+Built a responsive Next.js website for an online Quran academy, with inquiry and trial-booking flows and integrations. After launch, I worked on technical SEO, including structured metadata, crawlability, indexing and analytics integrations, to improve the site's foundations for search and customer acquisition.
 
-![AWS](https://img.shields.io/badge/AWS-090A0C?style=for-the-badge&logo=amazonwebservices&logoColor=E55F18)
-![Vercel](https://img.shields.io/badge/Vercel-090A0C?style=for-the-badge&logo=vercel&logoColor=E55F18)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-090A0C?style=for-the-badge&logo=cloudflare&logoColor=E55F18)
-![Linux](https://img.shields.io/badge/Linux-090A0C?style=for-the-badge&logo=linux&logoColor=E55F18)
+**Stack:** Next.js, TypeScript, Tailwind CSS, Vercel, Google Search Console, GA4
 
-### Development
+### AJ Oracle — Connected artist publishing ecosystem
 
-![Git](https://img.shields.io/badge/Git-090A0C?style=for-the-badge&logo=git&logoColor=E55F18)
-![GitHub](https://img.shields.io/badge/GitHub-090A0C?style=for-the-badge&logo=github&logoColor=E55F18)
+**Role:** Website development, technical architecture and systems integration
 
----
+Originally built the artist's WordPress website and later worked on its Next.js rebuild. My work focused on the website architecture and integration with a shared Supabase backend and CMS for dynamic music, news, blogs and video content. The broader team ecosystem includes a separate Flutter mobile app developed by another team member.
 
-## 🚀 Selected Work
+**Stack:** Next.js, Supabase, Vercel, WordPress (original build)
 
-### [SoulWithQuran](https://github.com/faisaldev5/soul-with-quran)
-Currently building a lead-generation website for an online Quran academy, using **Next.js, TypeScript, Tailwind CSS**, and a reusable component-based architecture.
+### MDCAT Platform — Learning and assessment system
 
-### [MDCAT Frontend](https://github.com/faisaldev5/mdcat-frontend)
-A **Next.js and TypeScript** frontend for a headless WordPress-based MDCAT preparation platform, styled with **Tailwind CSS**.
+**Role:** Custom plugin and backend development
 
-### [MDCAT Platform](https://github.com/faisaldev5/mdcat-platform)
-A custom **WordPress plugin (PHP, Composer)** powering the admin panel, REST API endpoints, and database logic for an MDCAT preparation platform.
+Developed custom WordPress/PHP functionality for a medical entrance-exam preparation platform. My work covered database-backed academic content, question and quiz logic, administrative workflows and REST APIs for the decoupled student experience.
 
-### [Portfolio Frontend](https://github.com/faisaldev5/portfolio-frontend)
-A **headless WordPress portfolio frontend** built with **Next.js, TypeScript, and Tailwind CSS**, deployed on Vercel.
+**Stack:** PHP, WordPress, REST APIs, relational database
 
----
+## SparkDevX
 
-<p align="center">
-  <b>Have a project in mind or looking for a developer? Let's talk.</b><br/><br/>
-  <a href="mailto:faisal@sparkdevx.com">faisal@sparkdevx.com</a>
-  &nbsp;•&nbsp;
-  <a href="https://faisaldev.net">faisaldev.net</a>
-  &nbsp;•&nbsp;
-  <a href="https://sparkdevx.com">SparkDevX</a>
-</p>
+As co-founder of [SparkDevX](https://sparkdevx.com/), I work on business development, client requirements, solution scoping, technical leadership and project delivery. I am hands-on in turning business needs into technical decisions, coordinating implementation and supporting the software through launch.
+
+## Connect
+
+I'm open to discussing software projects, integrations, automation and technical collaborations.
+
+[faisal@faisaldev.net](mailto:faisal@faisaldev.net) · [SparkDevX](https://sparkdevx.com/) · [LinkedIn](https://www.linkedin.com/in/faisaldev5/) · [X](https://x.com/faisaldev5) · [Instagram](https://www.instagram.com/faisaldev5/)
